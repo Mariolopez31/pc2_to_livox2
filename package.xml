@@ -3,7 +3,7 @@
 <package format="3">
   <name>pc2_to_livox2</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Bridge from sensor_msgs/PointCloud2 to livox_ros_driver2/msg/CustomMsg for Fast-LIO2.</description>
   <maintainer email="al427817@uji.es">mario-cirtesu</maintainer>
   <license>TODO: License declaration</license>
 
